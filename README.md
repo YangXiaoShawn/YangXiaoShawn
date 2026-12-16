@@ -29,7 +29,7 @@ The public site navigation has seven sections:
 6. [Trove Quant](https://yangxiaoshawn.github.io/trove-quant/)
 7. [Enlightenment Technologies](https://yangxiaoshawn.github.io/enlightenment/)
 
-进度看板即将上线
+A progress dashboard for all projects is coming soon.
 
 ---
 
