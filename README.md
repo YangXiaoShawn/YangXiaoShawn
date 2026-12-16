@@ -4,22 +4,38 @@
 
 [![Personal Homepage](https://img.shields.io/badge/Portfolio-yangxiaoshawn.github.io-2458cc?style=flat-square)](https://yangxiaoshawn.github.io/)
 [![Unified Monorepo](https://img.shields.io/badge/Monorepo-open--economic--quant-16243a?style=flat-square)](https://github.com/YangXiaoShawn/open-economic-quant)
-[![Live Trading Monitor](https://img.shields.io/badge/Live_OOS_Monitor-Daily_Trading_Results-157366?style=flat-square)](https://yangxiaoshawn.github.io/#daily-monitor)
+[![October 2026 OOS Record](https://img.shields.io/badge/OOS_Record-October_2026_Archived-157366?style=flat-square)](https://yangxiaoshawn.github.io/daily-reports/)
 [![Hugging Face Dataset](https://img.shields.io/badge/HF_Dataset-4,042_Verified_Files-a34f18?style=flat-square)](https://huggingface.co/datasets/ShawnChamberlain/open-economic-quant-research-data)
 [![Interactive Space](https://img.shields.io/badge/HF_Space-Evidence_Observatory-7151a3?style=flat-square)](https://huggingface.co/spaces/ShawnChamberlain/open-economic-quant-research-observatory)
 
-I study how economic incentives, public policy, and information shape market outcomes. My work connects applied econometrics with quantitative asset pricing across a unified 8-project research monorepo ([`open-economic-quant`](https://github.com/YangXiaoShawn/open-economic-quant)) powered by `oeq-core v0.2.0` and tracked day by day in out-of-sample markets.
+I study how economic incentives, public policy, and information shape market outcomes. My work connects applied econometrics with quantitative asset pricing across a unified 8-project research monorepo ([`open-economic-quant`](https://github.com/YangXiaoShawn/open-economic-quant)) powered by `oeq-core v0.2.1`, with an October 2026 out-of-sample record (archived).
 
 - **Personal Homepage & Interactive Portfolio:** [https://yangxiaoshawn.github.io/](https://yangxiaoshawn.github.io/)
-- **Live Out-of-Sample Daily Trading Monitor:** [https://yangxiaoshawn.github.io/#daily-monitor](https://yangxiaoshawn.github.io/#daily-monitor)
+- **October 2026 Out-of-Sample Record (Archived):** [https://yangxiaoshawn.github.io/daily-reports/](https://yangxiaoshawn.github.io/daily-reports/)
 - **Daily Report Archive & Updated Results:** [Daily Reports](https://yangxiaoshawn.github.io/daily-reports/) · [Updated Results](https://yangxiaoshawn.github.io/updated-results/)
 - **Full Research Data & Interactive Lab:** [Hugging Face Dataset](https://huggingface.co/datasets/ShawnChamberlain/open-economic-quant-research-data) · [Hugging Face Space](https://huggingface.co/spaces/ShawnChamberlain/open-economic-quant-research-observatory)
 
 ---
 
+## Homepage
+
+The public site navigation has seven sections:
+
+1. [Home](https://yangxiaoshawn.github.io/)
+2. [Economics 2030](https://yangxiaoshawn.github.io/economics-2030/)
+3. [Professional Courses](https://yangxiaoshawn.github.io/courses/)
+4. [Research Bank](https://yangxiaoshawn.github.io/replications/)
+5. [Individual Research](https://yangxiaoshawn.github.io/research/)
+6. [Trove Quant](https://yangxiaoshawn.github.io/trove-quant/)
+7. [Enlightenment Technologies](https://yangxiaoshawn.github.io/enlightenment/)
+
+A progress dashboard for all projects is coming soon.
+
+---
+
 ## Unified Architecture (`open-economic-quant`)
 
-All eight empirical systems share a centralized econometric and portfolio infrastructure (`oeq-core v0.2.0`) with automated CI verification (`verify_monorepo.py` & `sync_ecosystem.py`):
+All eight empirical systems share a centralized econometric and portfolio infrastructure (`oeq-core v0.2.1`) with automated CI verification (`verify_monorepo.py` & `sync_ecosystem.py`):
 
 1. **Statistical & Econometric Primitives:** Empirical Bayes adaptive cross-sectional shrinkage, Ledoit-Wolf covariance regularization, Newey-West HAC inference, Politis-Romano stationary bootstrap, White Reality Check, and Deflated Sharpe Ratio (DSR).
 2. **Execution & Implementation Shortfall:** Turnover-damped portfolio weights, break-even transaction cost solvers, latency-grid simulation, and Almgren-Chriss square-root market impact.
@@ -42,9 +58,9 @@ All eight empirical systems share a centralized econometric and portfolio infras
 
 ---
 
-## Live Out-of-Sample Daily Trading Monitor
+## October 2026 Out-of-Sample Record (Archived)
 
-Tracked daily on [yangxiaoshawn.github.io/#daily-monitor](https://yangxiaoshawn.github.io/#daily-monitor) with full implementation-shortfall stress audits:
+Archived October 2026 out-of-sample record (through 2026-10-28) on [yangxiaoshawn.github.io/daily-reports/](https://yangxiaoshawn.github.io/daily-reports/), with full implementation-shortfall stress audits:
 
 - **CryptoFactors (`105` Perpetuals, Binance Vision + OKX UTC):**
   - **Product B Deliverable (24-Perp Short Hedge, 8h Funding & 1-Min Delay):** $+28.41\%$ cumulative net return ($+0.81$ Sharpe) over $537$ days ($500\text{k}\text{--}1\text{M}$ capacity), gaining $+1.52\%$ market-neutral alpha on the Oct 22 crash day.
